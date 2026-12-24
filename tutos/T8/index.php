@@ -16,3 +16,6 @@ $stmtCategories = $pdo->query("SELECT * FROM categories ORDER BY libelle ASC");
 $categories = $stmtCategories->fetchAll();
 
 var_dump($articles);
+
+require 'index-template.php';
+?>
